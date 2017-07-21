@@ -1,9 +1,9 @@
 # Welcome to the hack400tool wiki!
 
 ## What is _hack400tool_ suite?
-![](https://github.com/hackthelegacy/hack400tool/blob/master/src/org/hackthelegacy/hack400tool/ibmiscannergui/hack400scanner.png)
-![](https://github.com/hackthelegacy/hack400tool/blob/master/src/org/hackthelegacy/hack400tool/ibmiscannergui/hack400exploiter.png)
-![](https://github.com/hackthelegacy/hack400tool/blob/master/src/org/hackthelegacy/hack400tool/ibmiscannergui/hack400auditor.png)
+![](https://github.com/hackthelegacy/hack400tool/blob/master/docs/hack400scanner.png)
+![](https://github.com/hackthelegacy/hack400tool/blob/master/docs/hack400exploiter.png)
+![](https://github.com/hackthelegacy/hack400tool/blob/master/docs/hack400auditor.png)
 
 _hack400tool_ (or actually its core) was initially created in 2010 to boost security assessments on AS/400 systems, that otherwise had to be done by either manual dumps of settings or a number of CL programs that would partly automate the job. This was time costly and required heavy involvement of IT personnel. A decision was made to create a "thick client" that would allow for gathering data externally in a controlled way. Over time, the functionality of the _hack400tool_'s core class, `IBMiConnector`, has grown substantially.
 
