@@ -14,7 +14,11 @@ The main window of hack400 looks as follows:
 ![](https://github.com/hackthelegacy/hack400tool/blob/master/docs/hack400scannergui.png)
 
 ## Connecting to the system
-In order to start, enter the _system DNS name_ (or IP address), _user name_ and _password_ into designated fields. If you wish to connect using secure ports, make sure that the _Use SSL_ option is checked. Also, you may wish to specify a _library_ where the temporary output will be stored, as well as choose an option to create a library. For production scans, we recommend using _QTEMP_ in order to minimise the number of scan leftovers on the system. You can also check the various functions like usage of net sockets or JDBC, depending on your system configuration. Finally, you can select the output folder where all scan results will be stored. By default it is the running folder of the _jar_ file.
+In order to start, enter the _system DNS name_ (or IP address), _user name_ and _password_ into designated fields. If you wish to connect using secure ports, make sure that the _Use SSL_ option is checked. Also, you may wish to specify a _library_ where the temporary output will be stored, as well as choose an option to create a library. For production scans, we recommend using _QTEMP_ in order to minimise the number of scan leftovers on the system. 
+You can also check the various functions like usage of net sockets or JDBC, depending on your system configuration. 
+
+Finally, you can select the output folder where all scan results will be stored. By default it is the running folder of the _jar_ file.
+
 To connect to the system, press the _Connect_ button. After a successful connection attempt, the scan functionality will be enabled.
 
 ## Performing the scans
@@ -32,7 +36,7 @@ Depending on the system (mis)configuration and your privileges, you may be able 
 Before using, please note that:
 - [x] **Make sure you know what you are doing, especially when playing with production systems.**
 - [x] On large systems (with thousands of users) or when the connection is slow, the user list generation may work very slowly or result in timeouts and error messages.
-- [x] Depending on your privileges, the generated list may include also some users you cannot really escalate to due to system restrictions. Examples are users QDBSHR, QDBSHRDO, QTMPLPD. In that case, you will receive an error message after trying to escalate.
+- [x] Depending on your privileges, the generated list may include also some users you cannot really escalate to due to system restrictions. Examples are users _QDBSHR_, _QDBSHRDO_, _QTMPLPD_. In that case, you will receive an error message after trying to escalate.
 
 After the list of users has been generated, you may choose the user you want to switch to and click on _Escalate_ button. If successfully escalated, a confirmation message in the log will appear.
 
