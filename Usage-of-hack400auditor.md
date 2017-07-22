@@ -16,6 +16,7 @@ In order to perform a scan, enter the _system DNS name_ (or IP address), _user n
 
 If you wish to connect using secure ports, make sure that the _Use SSL_ option is checked.
 
+## Scan 
 During the scan, you can follow the progress in the status log field. After the scan is finished, the generated PDF file will be shown automatically on screen. Should you have no default PDF viewers installed, the file will be available in the `output` folder.
 
 ## IMPORTANT - note for SSL use
