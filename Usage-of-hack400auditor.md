@@ -18,5 +18,5 @@ If you wish to connect using secure ports, make sure that the _Use SSL_ option i
 
 During the scan, you can follow the progress in the status log field. After the scan is finished, the generated PDF file will be shown automatically on screen. Should you have no default PDF viewers installed, the file will be available in the `output` folder.
 
-### ❗️ ❗️ ❗️ **NOTE FOR SSL USE** ❗️ ❗️ ❗️ 
+## IMPORTANT - note for SSL use
 **_This program was written and compiled in compatibility mode for JDK1.7 and is designed to automatically accept self signed certificates. However, your specific Java version or settings in `java.security` may restrict that as well as restrict the usage of e.g. weak encryption algorithms, leading to SSL handshake errors. Please consult Java documentation for your specific situation, should any SSL related errors occur. You may also wish to add your trusted certificates using `<JAVA HOME>\bin\keytool -importcert -v -trustcacerts -file <certificate .cer file> -keystore <certificate store, usually cacerts>`._**
